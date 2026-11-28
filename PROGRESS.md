@@ -175,6 +175,16 @@ Docker Desktop 29.7.2 (WSL 2, 8 GB / 12 CPUs available to Docker).
 - Docs: README rewrite, docs/API.md, DEMO.md, RESULTS.md, PROTOTYPE-SCOPE.md, CHECKLIST.md,
   REPORT-ADDENDUM.md (draft for the author).
 
+## Update (2026-11-28)
+- `npm run seed:stream` adds continuous changes; dataset now 104 repositories, 24,395 chunks,
+  26,952 events (meets the brief's optional dataset).
+- Search projector no longer rewrites a repository's documents on access grants/revokes
+  (membership is never read from the index); only visibility changes update the index.
+- `bench:drain` now finishes a group only at zero Kafka lag on every partition; the 15 Nov backlog
+  timings were too optimistic and are replaced by a measured replay (docs/RESULTS.md section 4).
+- Final run: Recall@10 1.0, MRR 0.822, citations 83/83, 0 leaks, 0 stale advice; search p50 102 ms;
+  answer p50 401 ms; write-to-searchable p50 1.0 s. 105 tests passing.
+
 ## Known limitations
 - No automated frontend tests (flows were checked manually in the browser).
 - No Content-Security-Policy header in the Vite dev server (would be set by the production web server).

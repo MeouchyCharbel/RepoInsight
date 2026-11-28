@@ -1,6 +1,6 @@
 {
   "kind": "retrieval-evaluation",
-  "run_at": "2026-11-15T09:16:57.934Z",
+  "run_at": "2026-11-28T11:07:10.156Z",
   "methodology": "Hand-labelled judgments (eval/queries.json) on the synthetic scenario; BM25 retrieval with permission pre-filter and MongoDB post-verification; top 10 per query. Small dataset: results show correctness of the pipeline, not production-scale relevance.",
   "environment": {
     "machine": {
@@ -19,15 +19,15 @@
     "topology": "single-node MongoDB replica set, single OpenSearch node, single Kafka broker (Docker Desktop, WSL 2)",
     "dataset": {
       "repositories": 104,
-      "issues": 1841,
+      "issues": 1881,
       "pull_requests": 12,
-      "comments": 5448,
+      "comments": 10290,
       "document_revisions": 829,
-      "chunks": 16576,
+      "chunks": 24395,
       "commits": 48,
-      "outbox_events": 11882,
+      "outbox_events": 26952,
       "unpublished_events": 0,
-      "index_documents": 16576
+      "index_documents": 24395
     }
   },
   "metrics": {
@@ -50,7 +50,7 @@
       "top3": [
         "docs/tls.md@rev3#secure-defaults L3-10",
         "release/v2.4.1@rev1#security L3-5",
-        "release/v2.3.5@rev1#security L3-5"
+        "docs/ocsp.md@rev1#ocsp-stapling L1-3"
       ]
     },
     {

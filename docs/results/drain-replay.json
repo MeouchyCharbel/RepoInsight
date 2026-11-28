@@ -1,0 +1,260 @@
+{
+  "kind": "projection-drain-backlog",
+  "run_at": "2026-11-28T11:06:24.956Z",
+  "methodology": "Completion per consumer group = Kafka-reported lag 0 on every partition it consumes (committed offset = log-end offset), polled every second. One consumer per group; ri.changes has 6 partitions, ri.permissions 3.",
+  "environment": {
+    "machine": {
+      "cpu": "13th Gen Intel(R) Core(TM) i7-1355U",
+      "logical_cores": 12,
+      "memory_gb": 17,
+      "os": "win32 10.0.26300"
+    },
+    "software": {
+      "node": "v24.14.1",
+      "docker_engine": "29.7.2",
+      "mongodb": "8.0.12",
+      "opensearch": "2.19.2",
+      "kafka": "3.9.1 (KRaft)"
+    },
+    "topology": "single-node MongoDB replica set, single OpenSearch node, single Kafka broker (Docker Desktop, WSL 2)",
+    "dataset": {
+      "repositories": 104,
+      "issues": 1881,
+      "pull_requests": 12,
+      "comments": 10290,
+      "document_revisions": 829,
+      "chunks": 24395,
+      "commits": 48,
+      "outbox_events": 26952,
+      "unpublished_events": 0,
+      "index_documents": 24395
+    }
+  },
+  "initial_lag_events": {
+    "ri-search-projector": 14822,
+    "ri-activity-projector": 9390,
+    "ri-graph-projector": 9390
+  },
+  "unpublished_outbox_at_start": 0,
+  "seconds_to_catch_up": {
+    "relay": 0,
+    "ri-search-projector": 240.8,
+    "ri-activity-projector": 87.8,
+    "ri-graph-projector": 349.1
+  },
+  "events_per_second": {
+    "ri-search-projector": 62,
+    "ri-activity-projector": 107,
+    "ri-graph-projector": 27
+  },
+  "index_matches_mongodb": true,
+  "samples": [
+    {
+      "t_s": 0,
+      "lag": {
+        "ri-search-projector": 14822,
+        "ri-activity-projector": 9390,
+        "ri-graph-projector": 9390
+      },
+      "index_docs": 19666
+    },
+    {
+      "t_s": 16,
+      "lag": {
+        "ri-search-projector": 14822,
+        "ri-activity-projector": 9390,
+        "ri-graph-projector": 9390
+      },
+      "index_docs": 20546
+    },
+    {
+      "t_s": 32,
+      "lag": {
+        "ri-search-projector": 14822,
+        "ri-activity-projector": 7818,
+        "ri-graph-projector": 9390
+      },
+      "index_docs": 21185
+    },
+    {
+      "t_s": 48,
+      "lag": {
+        "ri-search-projector": 13239,
+        "ri-activity-projector": 4697,
+        "ri-graph-projector": 9390
+      },
+      "index_docs": 21658
+    },
+    {
+      "t_s": 64,
+      "lag": {
+        "ri-search-projector": 9334,
+        "ri-activity-projector": 3114,
+        "ri-graph-projector": 9390
+      },
+      "index_docs": 21851
+    },
+    {
+      "t_s": 79,
+      "lag": {
+        "ri-search-projector": 9334,
+        "ri-activity-projector": 1556,
+        "ri-graph-projector": 7807
+      },
+      "index_docs": 22502
+    },
+    {
+      "t_s": 94,
+      "lag": {
+        "ri-search-projector": 9350,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 7823
+      },
+      "index_docs": 22906
+    },
+    {
+      "t_s": 110,
+      "lag": {
+        "ri-search-projector": 7796,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 7841
+      },
+      "index_docs": 23543
+    },
+    {
+      "t_s": 125,
+      "lag": {
+        "ri-search-projector": 7817,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 6306
+      },
+      "index_docs": 23813
+    },
+    {
+      "t_s": 140,
+      "lag": {
+        "ri-search-projector": 6261,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 6306
+      },
+      "index_docs": 23842
+    },
+    {
+      "t_s": 156,
+      "lag": {
+        "ri-search-projector": 6261,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 6306
+      },
+      "index_docs": 23948
+    },
+    {
+      "t_s": 172,
+      "lag": {
+        "ri-search-projector": 4748,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 6306
+      },
+      "index_docs": 24183
+    },
+    {
+      "t_s": 187,
+      "lag": {
+        "ri-search-projector": 4748,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 4698
+      },
+      "index_docs": 24291
+    },
+    {
+      "t_s": 202,
+      "lag": {
+        "ri-search-projector": 3140,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 4698
+      },
+      "index_docs": 24340
+    },
+    {
+      "t_s": 218,
+      "lag": {
+        "ri-search-projector": 1613,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 4698
+      },
+      "index_docs": 24368
+    },
+    {
+      "t_s": 233,
+      "lag": {
+        "ri-search-projector": 1613,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 4698
+      },
+      "index_docs": 24395
+    },
+    {
+      "t_s": 248,
+      "lag": {
+        "ri-search-projector": 0,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 3148
+      },
+      "index_docs": 24395
+    },
+    {
+      "t_s": 264,
+      "lag": {
+        "ri-search-projector": 0,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 3177
+      },
+      "index_docs": 24395
+    },
+    {
+      "t_s": 279,
+      "lag": {
+        "ri-search-projector": 0,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 3201
+      },
+      "index_docs": 24395
+    },
+    {
+      "t_s": 294,
+      "lag": {
+        "ri-search-projector": 0,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 3215
+      },
+      "index_docs": 24395
+    },
+    {
+      "t_s": 310,
+      "lag": {
+        "ri-search-projector": 0,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 1655
+      },
+      "index_docs": 24395
+    },
+    {
+      "t_s": 325,
+      "lag": {
+        "ri-search-projector": 1,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 1672
+      },
+      "index_docs": 24395
+    },
+    {
+      "t_s": 341,
+      "lag": {
+        "ri-search-projector": 0,
+        "ri-activity-projector": 0,
+        "ri-graph-projector": 1680
+      },
+      "index_docs": 24395
+    }
+  ]
+}

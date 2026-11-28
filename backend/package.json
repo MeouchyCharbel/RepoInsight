@@ -18,7 +18,8 @@
     "eval": "tsx src/eval/run.ts",
     "bench": "tsx src/eval/bench.ts",
     "seed:scale": "tsx src/seed/scale.ts",
-    "bench:drain": "tsx src/eval/drain.ts"
+    "bench:drain": "tsx src/eval/drain.ts",
+    "seed:stream": "tsx src/seed/stream.ts"
   },
   "dependencies": {
     "@fastify/cookie": "^11.0.2",

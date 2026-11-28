@@ -42,12 +42,15 @@ export class SearchProjector {
         for (const src of (p.source_ids as string[] | undefined) ?? []) await this.index.projectSource(repo, src);
         return 'projected';
       case 'repo.visibility_changed':
-      case 'access.granted':
-      case 'access.revoked':
-        // Membership is never projected into the index (the query-time filter reads MongoDB);
-        // visibility and acl_epoch are, so they are refreshed here.
+        // Visibility is part of the query pre-filter, so every document of the repository is updated.
         await this.index.updateRepoAccess(repo);
         return 'access-updated';
+      case 'access.granted':
+      case 'access.revoked':
+        // Membership is never projected: the pre-filter reads it from MongoDB at query time and every
+        // hit is re-verified, so a grant or revoke needs no index write (acl_epoch in the index is
+        // informational and refreshed by the next visibility change or rebuild).
+        return 'ignored';
       default:
         return 'ignored';
     }
